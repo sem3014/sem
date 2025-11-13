@@ -1,0 +1,16 @@
+body{
+    background-image: url(i.jpg)
+}
+.car{
+    position: relative;
+    animation-name: anim;
+    animation-duration: 3s;
+}
+@keyframes anim{
+    0%{
+       left: 0;
+    }
+    100%{
+        left: 90%;
+    }  
+}
